@@ -2,6 +2,7 @@
 import Layout from "@/components/layout/Layout";
 import { useEffect } from "react";
 import ServicesSections from "@/components/services/ServicesSections";
+import SpaceGallery from "@/components/services/SpaceGallery";
 import ContactCTA from "@/components/home/ContactCTA";
 
 const Services = () => {
@@ -27,6 +28,8 @@ const Services = () => {
         </section>
         
         <ServicesSections />
+        
+        <SpaceGallery />
         
         <ContactCTA />
       </div>

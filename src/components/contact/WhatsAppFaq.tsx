@@ -3,7 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 const WhatsAppFaq = () => {
   return (
-    <section className="bg-gradient-to-br from-[#8B5CF6] to-[#0EA5E9] py-12 text-white">
+    <section className="bg-gradient-to-br from-mentalhealth-beige-500/80 to-mentalhealth-orange-600/80 py-12 text-white">
       <div className="container mx-auto px-4">
         <div className="max-w-3xl mx-auto">
           <div className="text-center">

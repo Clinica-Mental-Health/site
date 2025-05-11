@@ -6,17 +6,17 @@ const teamMembers = [
   {
     name: "Dra. Ana Silva",
     role: "Psiquiatra",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80",
+    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80",
   },
   {
     name: "Dr. Miguel Santos",
     role: "Psicólogo",
-    image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80",
+    image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=300&q=80",
   },
   {
     name: "Dra. Carolina Lima",
     role: "Neuropsicóloga",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
   }
 ];
 
@@ -38,7 +38,7 @@ const TeamPreview = () => {
               key={index} 
               className="group"
             >
-              <div className="relative overflow-hidden rounded-lg shadow-md mb-4 aspect-[3/4]">
+              <div className="relative overflow-hidden rounded-lg shadow-md mb-4 aspect-[1/1]">
                 <img 
                   src={member.image} 
                   alt={member.name} 

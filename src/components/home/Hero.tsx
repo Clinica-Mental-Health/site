@@ -10,7 +10,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative bg-mentalhealth-beige-50 min-h-screen flex items-center">
+    <section className="relative bg-mentalhealth-beige-50 min-h-[80vh] flex items-center">
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-20"
         style={{
@@ -18,7 +18,7 @@ const Hero = () => {
         }}
       ></div>
       
-      <div className="container mx-auto px-4 py-20 md:py-32 relative z-10">
+      <div className="container mx-auto px-4 py-16 md:py-24 relative z-10">
         <div className="max-w-xl mx-auto md:mx-0 md:max-w-lg text-center md:text-left">
           <h1 
             className={`mb-4 text-4xl md:text-5xl lg:text-6xl font-semibold text-mentalhealth-brown-600 transition-all duration-700 ${isVisible ? 'opacity-100' : 'opacity-0 translate-y-8'}`}
