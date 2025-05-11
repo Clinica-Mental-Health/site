@@ -1,6 +1,7 @@
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 
 const services = [
   {
@@ -54,10 +55,11 @@ const ServicesOverview = () => {
         
         <div className="text-center mt-10">
           <Button 
+            asChild
             className="bg-transparent hover:bg-mentalhealth-beige-500 text-mentalhealth-brown-600 hover:text-white border border-mentalhealth-beige-500 transition-colors"
             variant="outline"
           >
-            Ver Todas as Especialidades
+            <Link to="/especialidades">Ver Todas as Especialidades</Link>
           </Button>
         </div>
       </div>

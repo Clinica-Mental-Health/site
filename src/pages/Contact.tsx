@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone, WhatsApp, Info } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const Contact = () => {
@@ -178,6 +178,68 @@ const Contact = () => {
                       referrerPolicy="no-referrer-when-downgrade"
                       title="Mapa da localização da clínica Mental Health"
                     ></iframe>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Nova Seção: WhatsApp */}
+        <section className="bg-gradient-to-br from-[#8B5CF6] to-[#0EA5E9] py-16 text-white">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <div>
+                  <h2 className="text-3xl font-semibold mb-6 flex items-center">
+                    <WhatsApp className="mr-3 h-8 w-8" />
+                    Atendimento via WhatsApp
+                  </h2>
+                  <p className="text-lg mb-6">
+                    Para maior comodidade, oferecemos atendimento rápido via WhatsApp. 
+                    Tire dúvidas, agende consultas ou receba orientações iniciais.
+                  </p>
+                  <div className="bg-white/20 backdrop-blur-sm rounded-lg p-6 shadow-lg space-y-4">
+                    <div className="flex items-center">
+                      <Info className="h-5 w-5 mr-3 text-white" />
+                      <p className="text-sm">Horário de atendimento no WhatsApp: Segunda a sexta, das 8h às 18h</p>
+                    </div>
+                    <div className="flex items-center">
+                      <Info className="h-5 w-5 mr-3 text-white" />
+                      <p className="text-sm">Tempo médio de resposta: até 2 horas</p>
+                    </div>
+                    <div className="flex items-center">
+                      <Info className="h-5 w-5 mr-3 text-white" />
+                      <p className="text-sm">Para emergências, ligue para (11) 3456-7890</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="text-center">
+                  <div className="bg-white rounded-2xl p-8 shadow-xl max-w-xs mx-auto transform transition-all hover:scale-105">
+                    <WhatsApp className="h-16 w-16 mx-auto mb-4 text-green-500" />
+                    <h3 className="text-mentalhealth-brown-600 text-xl font-semibold mb-4">Fale conosco agora!</h3>
+                    <p className="text-mentalhealth-brown-600/80 mb-6">
+                      Escaneie o QR code abaixo ou clique no botão para iniciar uma conversa.
+                    </p>
+                    <div className="bg-gray-100 p-2 rounded-lg mb-6">
+                      <img 
+                        src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://wa.me/5511912345678" 
+                        alt="QR Code WhatsApp" 
+                        className="w-full h-auto"
+                      />
+                    </div>
+                    <Button asChild className="w-full bg-green-500 hover:bg-green-600">
+                      <a 
+                        href="https://wa.me/5511912345678" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center"
+                      >
+                        <WhatsApp className="mr-2 h-5 w-5" />
+                        Iniciar conversa
+                      </a>
+                    </Button>
                   </div>
                 </div>
               </div>

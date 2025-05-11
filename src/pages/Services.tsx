@@ -1,7 +1,9 @@
 
 import Layout from "@/components/layout/Layout";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Button } from "@/components/ui/button";
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 
 const Services = () => {
   useEffect(() => {
@@ -11,6 +13,7 @@ const Services = () => {
   return (
     <Layout>
       <div className="pt-20">
+        {/* Seção Principal com Tabs */}
         <section className="bg-mentalhealth-beige-50 py-16 md:py-24">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
@@ -120,25 +123,153 @@ const Services = () => {
                       <li className="mb-2">Cartões de débito</li>
                       <li className="mb-2">Transferência PIX</li>
                     </ul>
-                    <h3 className="text-xl font-medium mb-3 text-mentalhealth-brown-600">Convênios:</h3>
-                    <p className="mb-2">
-                      Trabalhamos com os principais convênios e planos de saúde do mercado:
-                    </p>
-                    <ul className="list-disc pl-5 mb-4">
-                      <li className="mb-2">Amil</li>
-                      <li className="mb-2">Bradesco Saúde</li>
-                      <li className="mb-2">SulAmérica</li>
-                      <li className="mb-2">Unimed</li>
-                      <li className="mb-2">Porto Seguro</li>
-                      <li className="mb-2">Entre outros (consulte disponibilidade)</li>
-                    </ul>
-                    <p className="mb-2 text-sm italic">
-                      * A cobertura dos planos pode variar conforme a categoria e a operadora. 
-                      Recomendamos verificar diretamente com seu convênio antes do agendamento.
-                    </p>
+                    <div className="p-4 bg-mentalhealth-beige-50 rounded-md border border-mentalhealth-beige-200 mb-4">
+                      <p className="text-sm italic">
+                        <strong>Nota:</strong> Não atendemos por planos de saúde ou convênios. Todos os nossos 
+                        atendimentos são particulares, garantindo assim total flexibilidade e personalização 
+                        do tratamento conforme as necessidades específicas de cada paciente.
+                      </p>
+                    </div>
                   </div>
                 </TabsContent>
               </Tabs>
+            </div>
+          </div>
+        </section>
+
+        {/* Nova Seção: Primeira Consulta */}
+        <section className="bg-white py-16">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-semibold text-mentalhealth-brown-600 mb-4">Sua Primeira Consulta</h2>
+                <p className="text-lg text-mentalhealth-brown-600/80 max-w-3xl mx-auto">
+                  Entendemos que buscar ajuda pode gerar inseguranças. Conheça como funciona sua primeira consulta conosco.
+                </p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div>
+                  <div className="mb-8">
+                    <div className="flex items-center mb-4">
+                      <span className="w-10 h-10 rounded-full bg-mentalhealth-beige-500 text-white flex items-center justify-center font-semibold mr-3">1</span>
+                      <h3 className="text-xl font-medium text-mentalhealth-brown-600">Agendamento</h3>
+                    </div>
+                    <p className="text-mentalhealth-brown-600/80 pl-14">
+                      Entre em contato por telefone, WhatsApp ou email para agendar sua primeira consulta. 
+                      Nossa equipe irá auxiliá-lo na escolha do profissional mais adequado para suas necessidades.
+                    </p>
+                  </div>
+                  
+                  <div className="mb-8">
+                    <div className="flex items-center mb-4">
+                      <span className="w-10 h-10 rounded-full bg-mentalhealth-beige-500 text-white flex items-center justify-center font-semibold mr-3">2</span>
+                      <h3 className="text-xl font-medium text-mentalhealth-brown-600">Chegada</h3>
+                    </div>
+                    <p className="text-mentalhealth-brown-600/80 pl-14">
+                      Recomendamos chegar com 15 minutos de antecedência para preencher uma ficha inicial. 
+                      Você será recebido em nossa recepção acolhedora enquanto aguarda ser chamado.
+                    </p>
+                  </div>
+                </div>
+                
+                <div>
+                  <div className="mb-8">
+                    <div className="flex items-center mb-4">
+                      <span className="w-10 h-10 rounded-full bg-mentalhealth-beige-500 text-white flex items-center justify-center font-semibold mr-3">3</span>
+                      <h3 className="text-xl font-medium text-mentalhealth-brown-600">A Consulta</h3>
+                    </div>
+                    <p className="text-mentalhealth-brown-600/80 pl-14">
+                      Durante a primeira sessão, o terapeuta fará perguntas para compreender melhor sua situação.
+                      Esta é uma oportunidade para você expressar suas preocupações e expectativas quanto ao tratamento.
+                    </p>
+                  </div>
+                  
+                  <div className="mb-8">
+                    <div className="flex items-center mb-4">
+                      <span className="w-10 h-10 rounded-full bg-mentalhealth-beige-500 text-white flex items-center justify-center font-semibold mr-3">4</span>
+                      <h3 className="text-xl font-medium text-mentalhealth-brown-600">Próximos Passos</h3>
+                    </div>
+                    <p className="text-mentalhealth-brown-600/80 pl-14">
+                      Ao final da primeira consulta, o profissional proporá um plano terapêutico personalizado,
+                      incluindo a frequência recomendada das sessões e possíveis abordagens para seu caso.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="text-center mt-8">
+                <Button 
+                  asChild
+                  className="bg-mentalhealth-beige-500 hover:bg-mentalhealth-orange-600 text-white px-8 py-6 text-lg"
+                >
+                  <Link to="/contato">Agende Sua Primeira Consulta</Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Nova Seção: Perguntas Frequentes */}
+        <section className="bg-mentalhealth-beige-50 py-16">
+          <div className="container mx-auto px-4">
+            <div className="max-w-5xl mx-auto">
+              <div className="text-center mb-12">
+                <h2 className="text-3xl font-semibold text-mentalhealth-brown-600 mb-4">Perguntas Frequentes</h2>
+                <p className="text-lg text-mentalhealth-brown-600/80 max-w-3xl mx-auto">
+                  Esclarecemos as dúvidas mais comuns sobre nossos atendimentos.
+                </p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="bg-white p-6 rounded-lg shadow-sm">
+                  <h3 className="text-xl font-medium text-mentalhealth-brown-600 mb-3">Qual a duração das sessões?</h3>
+                  <p className="text-mentalhealth-brown-600/80">
+                    Nossas sessões têm duração padrão de 50 minutos, o que é considerado o tempo ideal 
+                    para um atendimento terapêutico eficaz.
+                  </p>
+                </div>
+                
+                <div className="bg-white p-6 rounded-lg shadow-sm">
+                  <h3 className="text-xl font-medium text-mentalhealth-brown-600 mb-3">Com que frequência devo ir às sessões?</h3>
+                  <p className="text-mentalhealth-brown-600/80">
+                    A frequência é determinada junto com seu terapeuta, de acordo com suas necessidades específicas. 
+                    Geralmente, iniciamos com sessões semanais e ajustamos conforme o progresso.
+                  </p>
+                </div>
+                
+                <div className="bg-white p-6 rounded-lg shadow-sm">
+                  <h3 className="text-xl font-medium text-mentalhealth-brown-600 mb-3">Posso trocar de terapeuta?</h3>
+                  <p className="text-mentalhealth-brown-600/80">
+                    Sim. A relação terapêutica é fundamental para o sucesso do tratamento. 
+                    Se você sentir que não houve uma boa conexão, pode solicitar a troca de profissional.
+                  </p>
+                </div>
+                
+                <div className="bg-white p-6 rounded-lg shadow-sm">
+                  <h3 className="text-xl font-medium text-mentalhealth-brown-600 mb-3">O atendimento online é eficaz?</h3>
+                  <p className="text-mentalhealth-brown-600/80">
+                    Sim. Pesquisas mostram que a psicoterapia online pode ser tão eficaz quanto a presencial, 
+                    mantendo o mesmo nível de qualidade e resultados terapêuticos.
+                  </p>
+                </div>
+                
+                <div className="bg-white p-6 rounded-lg shadow-sm">
+                  <h3 className="text-xl font-medium text-mentalhealth-brown-600 mb-3">Quanto tempo dura um tratamento?</h3>
+                  <p className="text-mentalhealth-brown-600/80">
+                    O tempo de tratamento varia de acordo com cada caso. Alguns benefícios podem ser percebidos 
+                    logo nas primeiras sessões, enquanto processos mais profundos demandam mais tempo.
+                  </p>
+                </div>
+                
+                <div className="bg-white p-6 rounded-lg shadow-sm">
+                  <h3 className="text-xl font-medium text-mentalhealth-brown-600 mb-3">Preciso me preparar para a sessão?</h3>
+                  <p className="text-mentalhealth-brown-600/80">
+                    Não há necessidade de preparação específica. Apenas venha como você está, 
+                    com disposição para falar sobre o que estiver sentindo naquele momento.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </section>
