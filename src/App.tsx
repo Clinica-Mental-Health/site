@@ -12,8 +12,6 @@ import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
-import { Button } from "@/components/ui/button"; // Import for ServicesOverview
-
 // Create the QueryClient
 const queryClient = new QueryClient();
 
