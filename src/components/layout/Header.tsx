@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
@@ -46,9 +45,7 @@ const Header = () => {
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         <Link to="/" className="flex items-center">
-          <span className="text-2xl font-bold text-mentalhealth-brown-600">
-            Mental<span className="text-mentalhealth-beige-500">Health</span>
-          </span>
+          <img src="/LOGOTIPO_HORIZONTAL.png" alt="Logo Mental Health" className="h-16" />
         </Link>
 
         {/* Desktop Navigation */}

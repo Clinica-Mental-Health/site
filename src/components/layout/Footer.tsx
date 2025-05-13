@@ -1,4 +1,3 @@
-
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin } from 'lucide-react';
 
@@ -10,7 +9,7 @@ const Footer = () => {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div>
-            <h3 className="text-xl font-bold mb-4">Mental<span className="text-mentalhealth-beige-500">Health</span></h3>
+            <img src="/LOGOTIPO_HORIZONTAL.png" alt="Logo Mental Health" className="h-20 mb-4" />
             <p className="mb-4 text-mentalhealth-brown-600/80">
               Cuidando da sua saúde mental com abordagem humanizada e profissionalismo.
             </p>
