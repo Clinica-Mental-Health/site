@@ -1,4 +1,4 @@
-# Mental Health Sanctuary - Site da Clínica
+# Mental Health - Site da Clínica
 
 Este é o repositório do site para a Mental Health, uma clínica dedicada a oferecer cuidados em saúde mental e bem-estar psicológico. O site foi desenvolvido para fornecer informações sobre a clínica, seus serviços, especialidades e equipe, além de facilitar o contato para agendamentos.
 
