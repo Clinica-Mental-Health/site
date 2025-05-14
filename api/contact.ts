@@ -1,6 +1,10 @@
-import * as nodemailer from 'nodemailer';
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
 
 export default async function handler(req, res) {
+  // Carrega o nodemailer dinamicamente dentro da função
+  const nodemailer = (await import('nodemailer')).default;
+
   if (req.method === 'POST') {
     const {
       isPatient,
