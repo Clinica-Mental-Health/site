@@ -41,8 +41,13 @@ const TeamPreview = () => {
                 <img 
                   src={member.imageSrc} 
                   alt={member.name} 
-                  className="w-full h-full object-cover transition-transform duration-500"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-mentalhealth-brown-600/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end">
+                  <div className="p-6 text-white">
+                    <p className="font-light">Saiba mais</p>
+                  </div>
+                </div>
               </div>
               <h3 className="text-xl font-semibold text-mentalhealth-brown-600">{member.name}</h3>
               <p className="text-mentalhealth-orange-600">{member.role}</p>

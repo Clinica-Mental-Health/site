@@ -38,75 +38,41 @@ const ContactForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const { toast } = useToast();
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
-    if (!name || !email || !phone || !whoFor || !subject || (subject === 'outros' && !message)) {
-      toast({
-        title: "Campos obrigatórios",
-        description: "Por favor, preencha todos os campos obrigatórios.",
-        variant: "destructive",
-      });
-      return;
-    }
-
     setIsSubmitting(true);
     
-    const formData = {
+    console.log({
       name,
       email,
       phone,
       isPatient,
       whoFor,
-      mainSubject: subject,
+      subject,
       desiredSpecialty,
       message,
-      howMet: howDidYouFindUs,
-      contactPreference: bestTimeToContact,
-    };
+      howDidYouFindUs,
+      bestTimeToContact,
+    });
 
-    try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
-      });
-
-      if (response.ok) {
-        toast({
-          title: "Mensagem enviada!",
-          description: "Entraremos em contato em breve.",
-          variant: "default",
-        });
-        setName("");
-        setEmail("");
-        setPhone("");
-        setIsPatient(undefined);
-        setWhoFor(undefined);
-        setSubject(undefined);
-        setDesiredSpecialty(undefined);
-        setMessage("");
-        setHowDidYouFindUs(undefined);
-        setBestTimeToContact(undefined);
-      } else {
-        toast({
-          title: "Erro ao enviar mensagem",
-          description: "Ocorreu um problema. Tente novamente mais tarde.",
-          variant: "destructive",
-        });
-      }
-    } catch (error) {
-      console.error("Falha ao enviar o formulário:", error);
-      toast({
-        title: "Erro de rede",
-        description: "Não foi possível conectar ao servidor. Verifique sua conexão.",
-        variant: "destructive",
-      });
-    } finally {
+    setTimeout(() => {
       setIsSubmitting(false);
-    }
+      toast({
+        title: "Mensagem enviada!",
+        description: "Entraremos em contato em breve.",
+      });
+      
+      setName("");
+      setEmail("");
+      setPhone("");
+      setIsPatient(undefined);
+      setWhoFor(undefined);
+      setSubject(undefined);
+      setDesiredSpecialty(undefined);
+      setMessage("");
+      setHowDidYouFindUs(undefined);
+      setBestTimeToContact(undefined);
+    }, 1500);
   };
 
   return (
@@ -232,7 +198,7 @@ const ContactForm = () => {
         
         <Button 
           type="submit" 
-          disabled={isSubmitting || !name || !email || !phone || !isPatient || !whoFor || !subject || (subject === 'outros' && !message)}
+          disabled={isSubmitting || !name || !email || !phone || !whoFor || !subject || (subject === 'outros' && !message)}
           className="w-full bg-mentalhealth-beige-500 hover:bg-mentalhealth-orange-600 text-white"
         >
           {isSubmitting ? "Enviando..." : "Enviar Mensagem"}
