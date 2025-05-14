@@ -57,7 +57,7 @@ const Footer = () => {
         </div>
         
         <div className="border-t border-mentalhealth-brown-50/40 mt-8 pt-8 text-sm text-mentalhealth-brown-600/70">
-          <p>© {currentYear} Mental Health. Todos os direitos reservados.</p>
+          <p>© {currentYear} Mental Health & E-Omni Dev. Todos os direitos reservados.</p>
         </div>
       </div>
     </footer>
