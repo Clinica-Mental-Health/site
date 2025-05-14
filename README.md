@@ -1,73 +1,54 @@
-# Welcome to your Lovable project
+# Mental Health Sanctuary - Site da Clínica
 
-## Project info
+Este é o repositório do site para a Mental Health, uma clínica dedicada a oferecer cuidados em saúde mental e bem-estar psicológico. O site foi desenvolvido para fornecer informações sobre a clínica, seus serviços, especialidades e equipe, além de facilitar o contato para agendamentos.
 
-**URL**: https://lovable.dev/projects/71e6d866-19d3-42bc-baec-c1dfd1ada562
+## ✨ Sobre o Projeto
 
-## How can I edit this code?
+O site da Clínica Mental Health foi construído com o objetivo de ser uma plataforma informativa, acolhedora e de fácil navegação para pacientes e interessados nos serviços da clínica. Ele apresenta um design moderno e responsivo, adaptando-se a diferentes dispositivos.
 
-There are several ways of editing your application.
+## 🚀 Tecnologias Utilizadas
 
-**Use Lovable**
+O projeto foi desenvolvido utilizando as seguintes tecnologias e bibliotecas:
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/71e6d866-19d3-42bc-baec-c1dfd1ada562) and start prompting.
+*   **React:** Biblioteca JavaScript para construção de interfaces de usuário.
+*   **TypeScript:** Superset do JavaScript que adiciona tipagem estática.
+*   **Vite:** Ferramenta de build moderna e rápida para desenvolvimento front-end.
+*   **Tailwind CSS:** Framework CSS utility-first para estilização rápida e customizável.
+*   **Shadcn/UI:** Coleção de componentes de UI reusáveis construídos com Radix UI e Tailwind CSS.
+*   **React Router DOM:** Para gerenciamento de rotas no lado do cliente (SPA).
+*   **Lucide React:** Biblioteca de ícones SVG.
 
-Changes made via Lovable will be committed automatically to this repo.
+## ⚙️ Configuração e Execução Local
 
-**Use your preferred IDE**
+Para rodar este projeto localmente, siga os passos abaixo:
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1.  **Clone o repositório:**
+    ```bash
+    git clone <URL_DO_SEU_REPOSITORIO_GIT>
+    cd mental-health-sanctuary-site 
+    ```
+    (Substitua `<URL_DO_SEU_REPOSITORIO_GIT>` pela URL correta e `mental-health-sanctuary-site` pelo nome da pasta do seu projeto, se for diferente)
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+2.  **Instale as dependências:**
+    Certifique-se de ter o [Node.js](https://nodejs.org/) (que inclui o npm) instalado.
+    ```bash
+    npm install
+    ```
 
-Follow these steps:
+3.  **Inicie o servidor de desenvolvimento:**
+    ```bash
+    npm run dev
+    ```
+    Isso iniciará o servidor de desenvolvimento Vite, geralmente em `http://localhost:5173` (ou outra porta, se a 5173 estiver em uso). O site abrirá automaticamente no seu navegador padrão.
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 🌐 Deploy
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+O projeto está configurado para deploy na Vercel. Para o correto funcionamento das rotas de SPA na Vercel, foi adicionado um arquivo `vercel.json` na raiz do projeto.
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 🏢 Desenvolvido por
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+Este projeto foi desenvolvido com dedicação pela **E-Omni Dev**, empresa de desenvolvimento web.
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/71e6d866-19d3-42bc-baec-c1dfd1ada562) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+Agradecemos por visitar o repositório! Se tiver alguma dúvida ou sugestão, sinta-se à vontade para abrir uma issue.
