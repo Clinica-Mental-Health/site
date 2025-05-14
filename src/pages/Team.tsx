@@ -3,7 +3,7 @@ import { useEffect } from "react";
 
 const teamMembers = [
   {
-    name: "Dra. Michelle Britto",
+    name: "Michelle Britto",
     role: "Psicóloga - CRP 07/33579",
     imageSrc: "/images/MichelleBrittoPsicologa.jpg",
     bio: "Psicóloga clínica com experiência em terapia cognitivo-comportamental, atuando no atendimento de adultos e adolescentes com foco em transtornos de ansiedade, depressão e desenvolvimento pessoal.",
@@ -24,28 +24,28 @@ const teamMembers = [
     detailsLink: "#"
   },
   {
-    name: "Dra. Elisângela",
+    name: "Elisângela",
     role: "Psicopedagoga",
     imageSrc: "/images/ElisângelaPsicopedagoga.jpg",
     bio: "Psicopedagoga com ampla experiência em diagnóstico e intervenção de dificuldades de aprendizagem, auxiliando crianças e adolescentes a desenvolverem seu pleno potencial acadêmico.",
     detailsLink: "#"
   },
   {
-    name: "Dra. Ciceli Wolff",
+    name: "Ciceli Wolff",
     role: "Psicóloga",
     imageSrc: "/images/CiceliWolfPsicologa.jpg",
     bio: "Psicóloga especialista em psicologia infantil, utilizando abordagens lúdicas e criativas para o atendimento de crianças, auxiliando no desenvolvimento emocional e social.",
     detailsLink: "#"
   },
   {
-    name: "Dr. Gabriel Oliveira",
+    name: "Gabriel Oliveira",
     role: "Nutricionista",
     imageSrc: "/images/GabrielOliveirasNutricionista.jpg",
     bio: "Nutricionista focado em reeducação alimentar e nutrição esportiva, auxiliando pacientes a alcançarem seus objetivos de saúde e bem-estar através de planos alimentares personalizados.",
     detailsLink: "#"
   },
   {
-    name: "Dra. Alanna",
+    name: "Alanna",
     role: "Fonoaudióloga",
     imageSrc: "/images/AlannaFonoaudióloga.jpg",
     bio: "Fonoaudióloga com experiência em distúrbios da fala, linguagem e audição, atendendo crianças e adultos com foco na melhoria da comunicação e qualidade de vida.",

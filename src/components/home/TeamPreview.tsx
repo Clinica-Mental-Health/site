@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const teamMembers = [
   {
-    name: "Dra. Michelle Britto",
+    name: "Michelle Britto",
     role: "Psicóloga",
     imageSrc: "/images/MichelleBrittoPsicologa.jpg",
   },

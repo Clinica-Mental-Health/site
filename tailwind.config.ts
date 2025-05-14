@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -61,6 +60,8 @@ export default {
           "brown-600": "#4D2626",
           "orange-50": "#FFEAD4",
           "orange-600": "#7D4500",
+          "green-500": "#25D366",
+          "green-600": "#128C7E",
         },
       },
       borderRadius: {

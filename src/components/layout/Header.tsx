@@ -97,11 +97,6 @@ const Header = () => {
                   {link.name}
                 </Link>
               ))}
-              <Button 
-                className="mt-2 bg-mentalhealth-beige-500 text-white hover:bg-mentalhealth-orange-600"
-              >
-                Marcar Consulta
-              </Button>
             </nav>
           </div>
         </div>

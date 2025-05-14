@@ -60,30 +60,6 @@ const ContactInfo = () => {
           </CardContent>
         </Card>
 
-        {/* 2. Card WhatsApp */}
-        <Card className="bg-white border border-mentalhealth-brown-50 shadow-sm flex flex-col">
-          <CardContent className="p-6 flex-grow">
-            <div className="flex items-start">
-              <MessageSquare className="w-6 h-6 text-green-500 mr-4 mt-1" />
-              <div>
-                <h3 className="font-medium text-mentalhealth-brown-600">WhatsApp</h3>
-                <p className="text-mentalhealth-brown-600/80">+55 (51) 98127-7972</p>
-                <Button asChild size="sm" className="mt-2 bg-green-500 hover:bg-green-600">
-                  <a 
-                    href="https://api.whatsapp.com/send/?phone=5551981277972&text=Ol%C3%A1%2C+tudo+bem%3F+Estava+olhando+o+site+de+voc%C3%AAs+e+gostaria+de+mais+informa%C3%A7%C3%B5es.&type=phone_number&app_absent=0" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="flex items-center justify-center"
-                  >
-                    <MessageSquare className="mr-2 h-4 w-4" />
-                    Iniciar conversa
-                  </a>
-                </Button>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
-
         {/* 3. Card E-mail */}
         <Card className="bg-white border border-mentalhealth-brown-50 shadow-sm flex flex-col">
           <CardContent className="p-6 flex-grow">

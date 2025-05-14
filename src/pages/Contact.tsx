@@ -1,9 +1,10 @@
 import Layout from "@/components/layout/Layout";
 import { useEffect } from "react";
-import ContactForm from "@/components/contact/ContactForm";
 import ContactInfo from "@/components/contact/ContactInfo";
 import WhatsAppFaq from "@/components/contact/WhatsAppFaq";
-import { Card, CardContent } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { FaWhatsapp } from 'react-icons/fa';
 import { MapPin } from "lucide-react";
 import {
   Dialog,
@@ -81,6 +82,60 @@ const AddressLocationSection = () => (
   </section>
 );
 
+const WhatsAppContactCard = () => (
+  <Card className="h-full flex flex-col bg-mentalhealth-beige-50 border-mentalhealth-green-600 shadow-lg">
+    <CardHeader className="pb-4">
+      <CardTitle className="text-2xl font-semibold text-mentalhealth-green-700 flex items-center">
+        <FaWhatsapp className="w-7 h-7 mr-3 text-mentalhealth-green-600" />
+        Fale Conosco Pelo WhatsApp
+      </CardTitle>
+      <CardDescription className="text-mentalhealth-brown-600/90 pt-2 text-base">
+        Entre em contato de forma rápida e prática! Nossa equipe está pronta para te atender e tirar suas dúvidas.
+      </CardDescription>
+    </CardHeader>
+    <CardContent className="flex-grow flex flex-col justify-center items-center text-center">
+      <div className="mb-6 space-y-4 text-mentalhealth-brown-600/90">
+        <h4 className="font-semibold text-xl text-mentalhealth-green-700">
+          Como funciona nosso atendimento via WhatsApp:
+        </h4>
+        <ol className="list-decimal list-inside text-left space-y-2 text-base">
+          <li><strong>Primeiro Contato:</strong> Ao clicar no botão abaixo, você iniciará uma conversa conosco com uma mensagem automática.</li>
+          <li><strong>Triagem Inicial:</strong> Nossa equipe de atendimento responderá o mais breve possível para entender sua necessidade (agendamento, informações, etc.).</li>
+          <li><strong>Direcionamento:</strong> Encaminharemos sua solicitação ao setor ou profissional mais indicado para te ajudar.</li>
+          <li><strong>Agendamento (se necessário):</strong> Caso deseje marcar uma consulta, te auxiliaremos a encontrar o melhor horário e o especialista ideal para você.</li>
+        </ol>
+        <div className="pt-3 text-left">
+          <h5 className="font-semibold text-mentalhealth-green-700 mb-1">Pelo WhatsApp, você pode:</h5>
+          <ul className="list-disc list-inside space-y-1 text-base">
+            <li>Solicitar informações sobre nossos serviços e especialidades.</li>
+            <li>Verificar horários disponíveis e agendar sua consulta.</li>
+            <li>Tirar dúvidas rápidas sobre tratamentos e abordagens.</li>
+            <li>Obter informações sobre valores e formas de pagamento.</li>
+            <li>Confirmar ou reagendar seus atendimentos.</li>
+          </ul>
+        </div>
+        <p className="pt-4 text-base">
+          Estamos aqui para facilitar seu acesso aos nossos serviços e garantir um atendimento ágil e humanizado.
+        </p>
+      </div>
+      <Button 
+        asChild 
+        className="bg-mentalhealth-green-500 hover:bg-mentalhealth-green-600 text-white py-3 px-6 text-lg rounded-md w-full md:w-3/4 lg:w-2/3"
+      >
+        <a 
+          href="https://api.whatsapp.com/send/?phone=5551981277972&text=Ol%C3%A1%2C+tudo+bem%3F+Estava+olhando+o+site+de+voc%C3%AAs+e+gostaria+de+mais+informa%C3%A7%C3%B5es.&type=phone_number&app_absent=0"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center justify-center"
+        >
+          <FaWhatsapp className="w-5 h-5 mr-2 text-white" />
+          Conversar via WhatsApp
+        </a>
+      </Button>
+    </CardContent>
+  </Card>
+);
+
 const Contact = () => {
   useEffect(() => {
     document.title = "Contato - Mental Health";
@@ -102,7 +157,7 @@ const Contact = () => {
             </div>
             
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-              <ContactForm />
+              <WhatsAppContactCard />
               <ContactInfo />
             </div>
           </div>

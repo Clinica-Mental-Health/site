@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin } from 'lucide-react';
+import { FaWhatsapp } from 'react-icons/fa';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -20,7 +21,7 @@ const Footer = () => {
                 </svg>
               </a>
               <a href="https://api.whatsapp.com/send/?phone=5551981277972&text=Ol%C3%A1%2C+tudo+bem%3F+Estava+olhando+o+site+de+voc%C3%AAs+e+gostaria+de+mais+informa%C3%A7%C3%B5es.&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" className="text-mentalhealth-brown-600 hover:text-mentalhealth-beige-500 transition-colors">
-                <Phone className="w-6 h-6" />
+                <FaWhatsapp className="w-6 h-6" />
               </a>
             </div>
           </div>
@@ -50,7 +51,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center">
                 <Mail className="w-5 h-5 mr-2 text-mentalhealth-beige-500" />
-                <p>contato@mentalhealth.com.br</p>
+                <p>mentalhealthclin@gmail.com</p>
               </div>
             </div>
           </div>
