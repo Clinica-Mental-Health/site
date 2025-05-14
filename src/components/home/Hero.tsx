@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -32,10 +33,11 @@ const Hero = () => {
           
           <div className={`transition-all duration-700 delay-500 ${isVisible ? 'opacity-100' : 'opacity-0 translate-y-8'}`}>
             <Button 
+              asChild
               size="lg" 
               className="bg-mentalhealth-beige-500 hover:bg-mentalhealth-orange-600 text-white transition-colors font-medium px-6 py-3 text-base rounded-lg"
             >
-              Marcar Consulta
+              <Link to="/contato">Marcar Consulta</Link>
             </Button>
           </div>
         </div>
