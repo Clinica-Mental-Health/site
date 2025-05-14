@@ -1,44 +1,56 @@
-
 import Layout from "@/components/layout/Layout";
 import { useEffect } from "react";
 
 const teamMembers = [
   {
-    name: "Dra. Ana Silva",
-    role: "Psiquiatra",
-    bio: "Especialista em transtornos de ansiedade e depressão, com mais de 15 anos de experiência clínica. Formada pela USP com residência no Hospital das Clínicas.",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=80",
+    name: "Dra. Michelle Britto",
+    role: "Psicóloga - CRP 07/33579",
+    imageSrc: "/images/MichelleBrittoPsicologa.jpg",
+    bio: "Psicóloga clínica com experiência em terapia cognitivo-comportamental, atuando no atendimento de adultos e adolescentes com foco em transtornos de ansiedade, depressão e desenvolvimento pessoal.",
+    detailsLink: "#"
   },
   {
-    name: "Dr. Miguel Santos",
-    role: "Psicólogo",
-    bio: "Especialista em terapia cognitivo-comportamental, atua principalmente com adultos em questões relacionadas ao estresse e desenvolvimento pessoal.",
-    image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=500&q=80",
+    name: "Dra. Mailen",
+    role: "Médica",
+    imageSrc: "/images/MaillenMedica.jpg",
+    bio: "Médica generalista com foco em saúde da família e abordagem humanizada, buscando o bem-estar integral do paciente através da prevenção e tratamento de diversas condições de saúde.",
+    detailsLink: "#"
   },
   {
-    name: "Dra. Carolina Lima",
-    role: "Neuropsicóloga",
-    bio: "Especializada em avaliação neuropsicológica e reabilitação cognitiva, com foco em transtornos do neurodesenvolvimento e demências.",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80",
+    name: "Jane Bonapaz",
+    role: "Psicóloga",
+    imageSrc: "/images/JaneBonapazPsciologa.jpg",
+    bio: "Psicóloga com especialização em terapia familiar sistêmica, dedicada a auxiliar famílias e casais na resolução de conflitos e fortalecimento de vínculos afetivos.",
+    detailsLink: "#"
   },
   {
-    name: "Dr. Rafael Mendes",
-    role: "Psicólogo",
-    bio: "Especialista em terapia familiar sistêmica e mediação de conflitos. Atua no fortalecimento das relações familiares e na resolução de conflitos.",
-    image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80",
+    name: "Dra. Elisângela",
+    role: "Psicopedagoga",
+    imageSrc: "/images/ElisângelaPsicopedagoga.jpg",
+    bio: "Psicopedagoga com ampla experiência em diagnóstico e intervenção de dificuldades de aprendizagem, auxiliando crianças e adolescentes a desenvolverem seu pleno potencial acadêmico.",
+    detailsLink: "#"
   },
   {
-    name: "Dra. Juliana Ferreira",
-    role: "Psicóloga Infantil",
-    bio: "Especializada no atendimento de crianças e adolescentes, utilizando abordagens lúdicas e criativas para promover o desenvolvimento emocional saudável.",
-    image: "https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=500&q=80",
+    name: "Dra. Ciceli Wolff",
+    role: "Psicóloga",
+    imageSrc: "/images/CiceliWolfPsicologa.jpg",
+    bio: "Psicóloga especialista em psicologia infantil, utilizando abordagens lúdicas e criativas para o atendimento de crianças, auxiliando no desenvolvimento emocional e social.",
+    detailsLink: "#"
   },
   {
-    name: "Dr. Pedro Almeida",
-    role: "Psiquiatra",
-    bio: "Especialista em psiquiatria geriátrica, com foco em transtornos neurocognitivos e depressão em idosos. Defensor da abordagem integrativa em saúde mental.",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=500&q=80",
+    name: "Dr. Gabriel Oliveira",
+    role: "Nutricionista",
+    imageSrc: "/images/GabrielOliveirasNutricionista.jpg",
+    bio: "Nutricionista focado em reeducação alimentar e nutrição esportiva, auxiliando pacientes a alcançarem seus objetivos de saúde e bem-estar através de planos alimentares personalizados.",
+    detailsLink: "#"
   },
+  {
+    name: "Dra. Alanna",
+    role: "Fonoaudióloga",
+    imageSrc: "/images/AlannaFonoaudióloga.jpg",
+    bio: "Fonoaudióloga com experiência em distúrbios da fala, linguagem e audição, atendendo crianças e adultos com foco na melhoria da comunicação e qualidade de vida.",
+    detailsLink: "#"
+  }
 ];
 
 const Team = () => {
@@ -48,7 +60,7 @@ const Team = () => {
 
   return (
     <Layout>
-      <div className="pt-20">
+      <div>
         <section className="bg-white py-16 md:py-24">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">
@@ -68,7 +80,7 @@ const Team = () => {
                   <div className="bg-white border border-mentalhealth-brown-50 rounded-lg overflow-hidden shadow-sm group-hover:shadow-md transition-shadow">
                     <div className="relative aspect-[3/4] overflow-hidden">
                       <img 
-                        src={member.image} 
+                        src={member.imageSrc} 
                         alt={member.name} 
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                       />

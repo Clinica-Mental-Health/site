@@ -1,34 +1,30 @@
-
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 const AboutSection = () => {
   return (
-    <section className="section-padding bg-mentalhealth-orange-50">
-      <div className="container mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div className="order-2 lg:order-1">
-            <h2 className="text-3xl font-semibold text-mentalhealth-brown-600 mb-4">Sobre a Mental Health</h2>
-            <p className="text-lg text-mentalhealth-brown-600/80 mb-6">
-              Fundada em 2010, nossa clínica nasceu do desejo de proporcionar atendimento de qualidade em saúde mental, 
-              integrando diferentes abordagens terapêuticas e respeitando a individualidade de cada pessoa.
+    <section className="py-16 md:py-24 bg-mentalhealth-beige-50">
+      <div className="container mx-auto px-4">
+        <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="space-y-6">
+            <h2 className="text-3xl md:text-4xl font-semibold text-mentalhealth-brown-600">
+              Sobre a Mental Health
+            </h2>
+            <p className="text-mentalhealth-brown-600/80 text-lg leading-relaxed">
+              Na Mental Health, acreditamos que cuidar da saúde mental é mais do que oferecer um serviço — é construir um espaço onde cada pessoa se sinta ouvida, respeitada e acolhida em sua essência. Nascemos do desejo profundo de oferecer um cuidado que une afeto, ética e ciência, olhando com sensibilidade para as dores e potencialidades de cada história.
             </p>
-            <p className="text-lg text-mentalhealth-brown-600/80 mb-8">
-              Contamos com uma equipe multidisciplinar de profissionais altamente qualificados e 
-              comprometidos com o cuidado humanizado e baseado em evidências científicas.
+            <p className="text-mentalhealth-brown-600/80 text-lg leading-relaxed">
+              Aqui, cada detalhe foi pensado para que você se sinta seguro em ser quem é. Nossa equipe atua com escuta verdadeira, empatia e compromisso, promovendo bem-estar emocional e autonomia em todas as fases da vida. Porque, para nós, saúde mental começa quando alguém te vê de verdade.
             </p>
-            <Button 
-              asChild
-              className="bg-mentalhealth-beige-500 hover:bg-mentalhealth-orange-600 text-white"
-            >
-              <Link to="/sobre">Conheça Nossa História</Link>
+            <Button asChild size="lg" className="bg-[rgb(255,186,40)] hover:bg-[rgb(230,167,36)] text-white">
+              <Link to="/sobre">Saiba Mais Sobre Nós</Link>
             </Button>
           </div>
           
           <div className="order-1 lg:order-2 relative">
             <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg">
               <img 
-                src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=80" 
+                src="/images/clinica12.png" 
                 alt="Ambiente acolhedor da clínica Mental Health" 
                 className="w-full h-full object-cover"
               />

@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Link } from "react-router-dom";
@@ -72,8 +71,8 @@ const ServicesSections = () => {
               <div className="lg:col-span-2">
                 <div className="rounded-lg overflow-hidden shadow-lg h-full">
                   <img
-                    src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=500&h=600&q=80"
-                    alt="Atendimento Presencial"
+                    src="/images/atendimentoPresencial.jpg"
+                    alt="Consultório para atendimento presencial na Clínica Mental Health"
                     className="w-full h-full object-cover"
                   />
                 </div>

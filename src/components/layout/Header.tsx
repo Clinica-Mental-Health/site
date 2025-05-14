@@ -40,12 +40,17 @@ const Header = () => {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled 
           ? 'bg-white shadow-md py-2' 
-          : 'bg-transparent py-4'
+          : 'bg-transparent pb-4'
       }`}
     >
       <div className="container mx-auto px-4 flex justify-between items-center">
         <Link to="/" className="flex items-center">
-          <img src="/LOGOTIPO_HORIZONTAL.png" alt="Logo Mental Health" className="h-16" />
+          <span className="sr-only">Mental Health</span>
+          <img 
+            src="/images/LOGOTIPO_HORIZONTAL.png" 
+            className="h-16 transition-all duration-300 ease-in-out group-hover:opacity-80" 
+            alt="Mental Health Logo"
+          />
         </Link>
 
         {/* Desktop Navigation */}
@@ -63,11 +68,6 @@ const Header = () => {
               {link.name}
             </Link>
           ))}
-          <Button 
-            className="ml-4 bg-mentalhealth-beige-500 text-white hover:bg-mentalhealth-orange-600"
-          >
-            Marcar Consulta
-          </Button>
         </nav>
 
         {/* Mobile Navigation Toggle */}

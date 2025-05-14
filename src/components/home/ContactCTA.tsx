@@ -1,6 +1,6 @@
-
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { MessageSquare } from "lucide-react";
 
 const ContactCTA = () => {
   return (
@@ -19,21 +19,20 @@ const ContactCTA = () => {
               Entre em contato conosco para agendar sua consulta ou tirar dúvidas sobre nossos serviços. 
               Estamos aqui para ajudar você nessa jornada de autoconhecimento e bem-estar.
             </p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4">
+            <div className="flex justify-center">
               <Button 
                 asChild
-                className="bg-mentalhealth-beige-500 hover:bg-mentalhealth-orange-600 text-white"
+                className="bg-mentalhealth-beige-500 hover:bg-mentalhealth-orange-600 text-white flex items-center"
                 size="lg"
               >
-                <Link to="/contato">Marcar Consulta</Link>
-              </Button>
-              <Button 
-                asChild
-                variant="outline" 
-                className="border-mentalhealth-beige-500 text-mentalhealth-brown-600 hover:bg-mentalhealth-beige-500 hover:text-white"
-                size="lg"
-              >
-                <Link to="/contato">(11) 3456-7890</Link>
+                <a 
+                  href="https://api.whatsapp.com/send/?phone=5551981277972&text=Ol%C3%A1%2C+tudo+bem%3F+Estava+olhando+o+site+de+voc%C3%AAs+e+gostaria+de+mais+informa%C3%A7%C3%B5es.&type=phone_number&app_absent=0" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                >
+                  <MessageSquare className="mr-2 h-5 w-5" />
+                  Fale conosco e agende sua consulta
+                </a>
               </Button>
             </div>
           </div>

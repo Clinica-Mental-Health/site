@@ -1,22 +1,21 @@
-
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
 const teamMembers = [
   {
-    name: "Dra. Ana Silva",
-    role: "Psiquiatra",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=300&q=80",
+    name: "Dra. Michelle Britto",
+    role: "Psicóloga",
+    imageSrc: "/images/MichelleBrittoPsicologa.jpg",
   },
   {
-    name: "Dr. Miguel Santos",
-    role: "Psicólogo",
-    image: "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=300&q=80",
+    name: "Dra. Mailen",
+    role: "Médica",
+    imageSrc: "/images/MaillenMedica.jpg",
   },
   {
-    name: "Dra. Carolina Lima",
-    role: "Neuropsicóloga",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80",
+    name: "Jane Bonapaz",
+    role: "Psicóloga",
+    imageSrc: "/images/JaneBonapazPsciologa.jpg",
   }
 ];
 
@@ -40,7 +39,7 @@ const TeamPreview = () => {
             >
               <div className="relative overflow-hidden rounded-lg shadow-md mb-4 aspect-[1/1]">
                 <img 
-                  src={member.image} 
+                  src={member.imageSrc} 
                   alt={member.name} 
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />

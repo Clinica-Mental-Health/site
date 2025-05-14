@@ -1,4 +1,3 @@
-
 import Layout from "@/components/layout/Layout";
 import { useEffect } from "react";
 import SpecialtiesWithModals from "@/components/specialties/SpecialtiesWithModals";
@@ -11,7 +10,7 @@ const Specialties = () => {
 
   return (
     <Layout>
-      <div className="pt-20">
+      <div>
         <section className="bg-white py-16 md:py-24">
           <div className="container mx-auto px-4">
             <div className="text-center mb-16">

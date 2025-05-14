@@ -1,74 +1,51 @@
-
-import { Card, CardContent } from "@/components/ui/card";
+import { useState } from 'react';
+import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 
 const SpaceGallery = () => {
-  const spaceImages = [
-    {
-      src: "https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=crop&w=600&h=400&q=80",
-      alt: "Espaço de terapia"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=600&h=400&q=80",
-      alt: "Área de espera"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1527576539890-dfa815648363?auto=format&fit=crop&w=600&h=400&q=80",
-      alt: "Consultório"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=600&h=400&q=80",
-      alt: "Sala de terapia em grupo"
-    },
+  const clinicImages = [
+    { src: "/images/clinica8.jpg", alt: "Consultório da Clínica Mental Health 8" },
+    { src: "/images/clinica7.jpg", alt: "Consultório da Clínica Mental Health 7" },
+    { src: "/images/clinica5.jpg", alt: "Consultório da Clínica Mental Health 5" },
+    { src: "/images/clinica6.jpg", alt: "Consultório da Clínica Mental Health 6" },
+    { src: "/images/clinica2.jpg", alt: "Consultório da Clínica Mental Health 2" },
+    { src: "/images/clinica1.jpg", alt: "Consultório da Clínica Mental Health 1" },
+    { src: "/images/clinica10.jpg", alt: "Área de espera da Clínica Mental Health 10" },
+    { src: "/images/clinica11.jpg", alt: "Detalhe da decoração da Clínica Mental Health 11" },
   ];
+
+  const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   return (
     <section className="py-16 md:py-24 bg-mentalhealth-beige-50">
       <div className="container mx-auto px-4">
-        <div className="max-w-5xl mx-auto">
-          <div className="bg-white p-2 rounded-md inline-block mb-4">
-            <h2 className="text-3xl md:text-4xl font-semibold text-mentalhealth-brown-600">
-              Conheça Nosso Espaço
-            </h2>
-          </div>
-          
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 mt-8">
-            <div className="space-y-6">
-              <p className="text-lg text-mentalhealth-brown-600/80">
-                Nossa clínica foi projetada para proporcionar um ambiente acolhedor e tranquilo, 
-                onde você se sinta confortável e seguro durante seu processo terapêutico.
-              </p>
-              <p className="text-lg text-mentalhealth-brown-600/80">
-                Contamos com salas individuais equipadas com isolamento acústico, garantindo 
-                privacidade total durante as sessões. Nossa decoração foi pensada para criar 
-                uma atmosfera de calma e bem-estar.
-              </p>
-              <Card className="bg-mentalhealth-orange-50 border-mentalhealth-orange-600/20">
-                <CardContent className="p-6">
-                  <h3 className="font-semibold text-lg mb-2 text-mentalhealth-brown-600">Acessibilidade</h3>
-                  <p className="text-mentalhealth-brown-600/80">
-                    Nossa clínica dispõe de acessibilidade completa para pessoas com mobilidade reduzida, 
-                    incluindo rampas de acesso, banheiros adaptados e estacionamento reservado.
-                  </p>
-                </CardContent>
-              </Card>
-            </div>
-            
-            <div className="grid grid-cols-2 gap-4">
-              {spaceImages.map((image, index) => (
+        <div className="text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-semibold text-mentalhealth-brown-600">
+            Conheça Nosso Espaço
+          </h2>
+        </div>
+        
+        <Dialog open={!!selectedImage} onOpenChange={(isOpen) => !isOpen && setSelectedImage(null)}>
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 md:gap-6">
+            {clinicImages.map((image, index) => (
+              <DialogTrigger key={index} asChild onClick={() => setSelectedImage(image.src)}>
                 <div 
-                  key={index} 
-                  className="overflow-hidden rounded-lg shadow-md hover:shadow-lg transition-shadow"
+                  className="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow cursor-pointer group"
                 >
                   <img
                     src={image.src}
                     alt={image.alt}
-                    className="w-full h-full object-cover aspect-[3/2] hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover aspect-square group-hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-              ))}
-            </div>
+              </DialogTrigger>
+            ))}
           </div>
-        </div>
+          {selectedImage && (
+            <DialogContent className="max-w-3xl p-2 sm:p-4">
+              <img src={selectedImage} alt="Imagem ampliada da clínica" className="rounded-md w-full object-contain max-h-[80vh]" />
+            </DialogContent>
+          )}
+        </Dialog>
       </div>
     </section>
   );

@@ -1,4 +1,3 @@
-
 import {
   Dialog,
   DialogContent,
@@ -25,18 +24,18 @@ const SpecialtyModal = ({ title, children, imageSrc, triggerText = "Saiba mais" 
           {triggerText}
         </Button>
       </DialogTrigger>
-      <DialogContent className="sm:max-w-[700px] max-h-[90vh] overflow-y-auto">
+      <DialogContent className="sm:max-w-[700px] overflow-x-hidden">
         <DialogHeader>
-          <DialogTitle className="text-2xl text-mentalhealth-brown-600">{title}</DialogTitle>
-          <DialogDescription>
+          <DialogTitle className="text-sm text-mentalhealth-brown-600">{title}</DialogTitle>
+          <DialogDescription className="text-xs">
             Conheça mais sobre esta especialidade
           </DialogDescription>
         </DialogHeader>
         <div className="grid grid-cols-1 gap-6 py-4">
           <div className="rounded-md overflow-hidden">
-            <img src={imageSrc} alt={title} className="w-full h-auto object-cover" />
+            <img src={imageSrc} alt={title} className="w-2/3 h-auto object-cover mx-auto" />
           </div>
-          <div className="text-mentalhealth-brown-600/80 space-y-4">
+          <div className="text-xs text-mentalhealth-brown-600/80 space-y-2">
             {children}
           </div>
         </div>

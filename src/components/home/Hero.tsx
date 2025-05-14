@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { useEffect, useState } from "react";
 
@@ -10,13 +9,11 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative bg-mentalhealth-beige-50 min-h-[80vh] flex items-center">
+    <section className="relative bg-mentalhealth-beige-50 text-mentalhealth-brown-600 min-h-[calc(100vh-80px)] flex items-center justify-center overflow-hidden">
       <div 
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-20"
-        style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1920&q=80')"
-        }}
-      ></div>
+        className="absolute inset-0 bg-cover bg-center opacity-20"
+        style={{ backgroundImage: "url('/images/fundoMentalHealth.png')" }} 
+      />
       
       <div className="container mx-auto px-4 py-16 md:py-24 relative z-10">
         <div className="max-w-xl mx-auto md:mx-0 md:max-w-lg text-center md:text-left">
