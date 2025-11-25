@@ -11,10 +11,10 @@ const AboutSections = () => {
             <h2 className="text-3xl md:text-4xl font-semibold text-mentalhealth-brown-600 mb-6">Nossa História</h2>
             <div className="space-y-4 text-mentalhealth-brown-600/80 text-lg">
               <p>
-                <strong>Fundada em dezembro de 2024</strong>, em Esteio – RS, a Mental Health nasceu da visão da <strong>Psicóloga Michelle Britto</strong>, responsável técnica da clínica. Inspirada por sua vivência clínica e pelo cenário local, Michelle idealizou um espaço que unisse <strong>acolhimento, ética e rigor científico</strong> para atender às necessidades crescentes de saúde mental na região.
+                <strong>Fundada em dezembro de 2024</strong>, em Esteio – RS, a Mental Health nasceu da visão de criar um espaço que unisse <strong>acolhimento, ética e rigor científico</strong> para atender às necessidades crescentes de saúde mental na região.
               </p>
               <p>
-                O primeiro serviço lançado foi a psicoterapia individual para crianças, adolescentes e adultos. A repercussão foi imediata: em poucos meses, a demanda superou todas as expectativas. Para manter a qualidade, foi montada uma <strong>rede de parcerias estratégicas</strong> com profissionais de neuropsicologia, medicina clínica, fonoaudiologia e psicopedagogia.
+                O primeiro serviço lançado foi a psicoterapia individual para crianças, adolescentes e adultos. A repercussão foi imediata: em poucos meses, a demanda superou todas as expectativas. Para manter a qualidade, foi montada uma <strong>rede de parcerias estratégicas</strong> com profissionais de neuropsicologia, fonoaudiologia e psicopedagogia.
               </p>
               <p>
                 Desde então, alcançamos marcos como:

@@ -16,13 +16,13 @@ import {
 
 const LocationMap = () => (
   <div className="aspect-video rounded-lg overflow-hidden border border-mentalhealth-brown-50 shadow-sm">
-    <iframe 
-      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13842.168369621932!2d-51.1819813!3d-29.8486365!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95196f2c8e67b9f9%3A0xeda52301ba9a4d06!2sMental%20Health%20-%20Sa%C3%BAde%20mental%20e%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica!5e0!3m2!1spt-PT!2sbr!4v1747164811286!5m2!1spt-PT!2sbr" 
-      width="100%" 
-      height="100%" 
-      style={{ border:0 }} 
-      allowFullScreen 
-      loading="lazy" 
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13842.168369621932!2d-51.1819813!3d-29.8486365!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95196f2c8e67b9f9%3A0xeda52301ba9a4d06!2sMental%20Health%20-%20Sa%C3%BAde%20mental%20e%20avalia%C3%A7%C3%A3o%20neuropsicol%C3%B3gica!5e0!3m2!1spt-PT!2sbr!4v1747164811286!5m2!1spt-PT!2sbr"
+      width="100%"
+      height="100%"
+      style={{ border: 0 }}
+      allowFullScreen
+      loading="lazy"
       referrerPolicy="no-referrer-when-downgrade"
       title="Mapa da localização da clínica Mental Health"
     ></iframe>
@@ -40,10 +40,25 @@ const AddressLocationSection = () => (
               <div className="flex items-start">
                 <MapPin className="w-8 h-8 text-mentalhealth-beige-500 mr-4 mt-1 flex-shrink-0" />
                 <div>
-                  <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-2">Endereço</h3>
+                  <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-2">Unidade Esteio</h3>
                   <p className="text-mentalhealth-brown-600/80">
                     Reis Executive Center - R. dos Ferroviários, 215 - Sala 1007 - Centro<br />
                     Esteio - RS, 93265-150
+                  </p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+
+          <Card className="bg-white border border-mentalhealth-brown-50 shadow-sm">
+            <CardContent className="p-6">
+              <div className="flex items-start">
+                <MapPin className="w-8 h-8 text-mentalhealth-beige-500 mr-4 mt-1 flex-shrink-0" />
+                <div>
+                  <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-2">Unidade Tramandaí</h3>
+                  <p className="text-mentalhealth-brown-600/80">
+                    Av Atlântico 1698, Centro<br />
+                    Tramandaí - RS, 95590-000
                   </p>
                 </div>
               </div>
@@ -53,7 +68,7 @@ const AddressLocationSection = () => (
             <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-4">Reis Executive Center</h3>
             <Dialog>
               <DialogTrigger asChild>
-                <div 
+                <div
                   className="cursor-pointer mx-auto md:mx-0 rounded-lg overflow-hidden shadow-md hover:opacity-80 transition-opacity"
                   style={{ width: '30%' }}
                 >
@@ -65,9 +80,9 @@ const AddressLocationSection = () => (
                 </div>
               </DialogTrigger>
               <DialogContent className="max-w-3xl p-2 sm:p-4 flex justify-center items-center">
-                <img 
-                  src="/images/reisFachada1.png" 
-                  alt="Fachada do Prédio Reis Executive Center Ampliada" 
+                <img
+                  src="/images/reisFachada1.png"
+                  alt="Fachada do Prédio Reis Executive Center Ampliada"
                   className="rounded-md w-4/5 max-h-[85vh] object-contain"
                 />
               </DialogContent>
@@ -118,11 +133,11 @@ const WhatsAppContactCard = () => (
           Estamos aqui para facilitar seu acesso aos nossos serviços e garantir um atendimento ágil e humanizado.
         </p>
       </div>
-      <Button 
-        asChild 
+      <Button
+        asChild
         className="bg-mentalhealth-green-500 hover:bg-mentalhealth-green-600 text-white py-3 px-6 text-lg rounded-md w-full md:w-3/4 lg:w-2/3"
       >
-        <a 
+        <a
           href="https://api.whatsapp.com/send/?phone=5551981277972&text=Ol%C3%A1%2C+tudo+bem%3F+Estava+olhando+o+site+de+voc%C3%AAs+e+gostaria+de+mais+informa%C3%A7%C3%B5es.&type=phone_number&app_absent=0"
           target="_blank"
           rel="noopener noreferrer"
@@ -151,11 +166,11 @@ const Contact = () => {
                 Entre em Contato
               </h1>
               <p className="text-xl text-mentalhealth-brown-600/80 max-w-3xl mx-auto">
-                Estamos à disposição para responder suas dúvidas, receber sugestões 
+                Estamos à disposição para responder suas dúvidas, receber sugestões
                 ou agendar sua consulta. Entre em contato conosco por um dos nossos canais.
               </p>
             </div>
-            
+
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
               <WhatsAppContactCard />
               <ContactInfo />

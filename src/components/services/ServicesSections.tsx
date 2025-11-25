@@ -17,11 +17,11 @@ const ServicesSections = () => {
             <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 mt-8">
               <div className="lg:col-span-3 space-y-6">
                 <p className="text-lg text-mentalhealth-brown-600/80">
-                  Nosso atendimento presencial é realizado em um ambiente acolhedor e 
+                  Nosso atendimento presencial é realizado em um ambiente acolhedor e
                   confortável, projetado para proporcionar privacidade e bem-estar durante as sessões.
                 </p>
                 <p className="text-lg text-mentalhealth-brown-600/80">
-                  Contamos com salas individuais, equipadas com isolamento acústico e decoração 
+                  Contamos com salas individuais, equipadas com isolamento acústico e decoração
                   que promove tranquilidade, fundamentais para um bom processo terapêutico.
                 </p>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mt-6">Como funciona?</h3>
@@ -37,7 +37,7 @@ const ServicesSections = () => {
                       </p>
                     </div>
                   </div>
-                  
+
                   <div className="flex">
                     <div className="bg-mentalhealth-beige-500 text-white rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
                       <span>2</span>
@@ -49,7 +49,7 @@ const ServicesSections = () => {
                       </p>
                     </div>
                   </div>
-                  
+
                   <div className="flex">
                     <div className="bg-mentalhealth-beige-500 text-white rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0 mt-1">
                       <span>3</span>
@@ -99,11 +99,11 @@ const ServicesSections = () => {
               </div>
               <div className="lg:col-span-3 space-y-6 order-1 lg:order-2">
                 <p className="text-lg text-mentalhealth-brown-600/80">
-                  O atendimento online oferece a mesma qualidade do presencial, com a conveniência de poder 
+                  O atendimento online oferece a mesma qualidade do presencial, com a conveniência de poder
                   ser realizado de qualquer lugar com acesso à internet.
                 </p>
                 <p className="text-lg text-mentalhealth-brown-600/80">
-                  Utilizamos plataformas seguras e com criptografia para garantir a confidencialidade das sessões, 
+                  Utilizamos plataformas seguras e com criptografia para garantir a confidencialidade das sessões,
                   seguindo todos os padrões éticos e legais para teleatendimento em saúde mental.
                 </p>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mt-6">Vantagens do atendimento online</h3>
@@ -133,7 +133,7 @@ const ServicesSections = () => {
                 Oferecemos diversas opções de pagamento para facilitar seu acesso aos nossos serviços.
               </p>
             </div>
-            
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               <Card className="bg-white border-mentalhealth-brown-50 shadow-sm hover:shadow-md transition-shadow">
                 <CardContent className="p-8 flex flex-col items-center">
@@ -177,7 +177,7 @@ const ServicesSections = () => {
                 </CardContent>
               </Card>
             </div>
-            
+
             <div className="mt-12 p-6 bg-mentalhealth-orange-50 rounded-lg border border-mentalhealth-orange-600/20">
               <div className="flex items-start">
                 <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6 text-mentalhealth-orange-600 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -186,7 +186,7 @@ const ServicesSections = () => {
                 <div className="ml-4">
                   <h4 className="text-lg font-medium text-mentalhealth-orange-600">Importante sobre convênios</h4>
                   <p className="text-mentalhealth-brown-600/80 mt-1">
-                    Atualmente, não atendemos por convênios médicos. Todos os nossos atendimentos são particulares.
+                    Atualmente, não atendemos por convênios. Todos os nossos atendimentos são particulares.
                     Para mais informações sobre valores e pacotes de sessões, entre em contato conosco.
                   </p>
                 </div>

@@ -1,6 +1,8 @@
 
 import Layout from "@/components/layout/Layout";
 import Hero from "@/components/home/Hero";
+import { NatalSection } from "@/components/NatalSection";
+import { TramandaiSection } from "@/components/TramandaiSection";
 import ServicesOverview from "@/components/home/ServicesOverview";
 import AboutSection from "@/components/home/AboutSection";
 import TeamPreview from "@/components/home/TeamPreview";
@@ -16,6 +18,8 @@ const Index = () => {
   return (
     <Layout>
       <Hero />
+      <NatalSection />
+      <TramandaiSection />
       <ServicesOverview />
       <AboutSection />
       <TeamPreview />

@@ -45,7 +45,7 @@ const ContactInfo = () => {
   return (
     <div className="space-y-8">
       <h2 className="text-2xl font-semibold text-mentalhealth-brown-600 mb-6">Informações de Contato</h2>
-        
+
       <div className="flex flex-col gap-6">
         {/* 1. Card Telefone */}
         <Card className="bg-white border border-mentalhealth-brown-50 shadow-sm flex flex-col">
@@ -53,8 +53,11 @@ const ContactInfo = () => {
             <div className="flex items-start">
               <Phone className="w-6 h-6 text-mentalhealth-beige-500 mr-4 mt-1" />
               <div>
-                <h3 className="font-medium text-mentalhealth-brown-600">Telefone</h3>
-                <p className="text-mentalhealth-brown-600/80">+55 (51) 98127-7972</p>
+                <h3 className="font-medium text-mentalhealth-brown-600">Telefones</h3>
+                <div className="text-mentalhealth-brown-600/80">
+                  <p><span className="font-medium">Esteio:</span> +55 (51) 98127-7972</p>
+                  <p><span className="font-medium">Tramandaí:</span> +55 (51) 99202-1303</p>
+                </div>
               </div>
             </div>
           </CardContent>
@@ -72,13 +75,13 @@ const ContactInfo = () => {
             </div>
           </CardContent>
         </Card>
-        
+
         {/* 4. Redes Sociais */}
         <SocialMedia />
 
         {/* 5. Horário de Atendimento */}
         <BusinessHoursCard />
-        
+
       </div>
     </div>
   );

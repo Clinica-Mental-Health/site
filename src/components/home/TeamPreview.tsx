@@ -1,21 +1,15 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 
-const teamMembers = [
+const specialties = [
   {
-    name: "Michelle Britto",
-    role: "Psicóloga",
-    imageSrc: "/images/MichelleBrittoPsicologa.jpg",
+    title: "Psicologia",
+    imageSrc: "/images/clinica1.jpg",
   },
+
   {
-    name: "Dra. Mailen",
-    role: "Médica",
-    imageSrc: "/images/MaillenMedica.jpg",
-  },
-  {
-    name: "Jane Bonapaz",
-    role: "Psicóloga",
-    imageSrc: "/images/JaneBonapazPsciologa.jpg",
+    title: "Psicopedagogia",
+    imageSrc: "/images/psicopedagogia.jpg",
   }
 ];
 
@@ -24,34 +18,33 @@ const TeamPreview = () => {
     <section className="section-padding bg-white">
       <div className="container mx-auto">
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-semibold text-mentalhealth-brown-600 mb-4">Nossa Equipe</h2>
+          <h2 className="text-3xl font-semibold text-mentalhealth-brown-600 mb-4">Nossas Especialidades</h2>
           <p className="text-lg text-mentalhealth-brown-600/80 max-w-2xl mx-auto">
-            Conheça nossos profissionais altamente qualificados e comprometidos 
+            Conheça as áreas de atuação da nossa clínica, com profissionais altamente qualificados e comprometidos
             com a excelência no cuidado em saúde mental.
           </p>
         </div>
-        
+
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {teamMembers.map((member, index) => (
-            <div 
-              key={index} 
+          {specialties.map((specialty, index) => (
+            <div
+              key={index}
               className="group"
             >
               <div className="relative overflow-hidden rounded-lg shadow-md mb-4 aspect-[1/1]">
-                <img 
-                  src={member.imageSrc} 
-                  alt={member.name} 
+                <img
+                  src={specialty.imageSrc}
+                  alt={specialty.title}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <h3 className="text-xl font-semibold text-mentalhealth-brown-600">{member.name}</h3>
-              <p className="text-mentalhealth-orange-600">{member.role}</p>
+              <h3 className="text-xl font-semibold text-mentalhealth-brown-600">{specialty.title}</h3>
             </div>
           ))}
         </div>
-        
+
         <div className="text-center mt-10">
-          <Button 
+          <Button
             asChild
             className="bg-transparent hover:bg-mentalhealth-beige-500 text-mentalhealth-brown-600 hover:text-white border border-mentalhealth-beige-500 transition-colors"
             variant="outline"

@@ -11,9 +11,9 @@ const SpecialtiesWithModals = () => {
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="/images/atendimentoLibras.png" 
-                    alt="Profissional realizando atendimento em LIBRAS" 
+                  <img
+                    src="/images/atendimentoLibras.png"
+                    alt="Profissional realizando atendimento em LIBRAS"
                     className="w-full h-48 object-cover"
                   />
                 </div>
@@ -22,8 +22,8 @@ const SpecialtiesWithModals = () => {
                   Oferecemos atendimento psicoterapêutico especializado em Língua Brasileira de Sinais (LIBRAS), garantindo comunicação acessível e inclusiva para a comunidade surda.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Atendimento em LIBRAS 🤟🏼" 
+                  <SpecialtyModal
+                    title="Atendimento em LIBRAS 🤟🏼"
                     imageSrc="/images/atendimentoLibras.png"
                   >
                     <p className="text-xs">
@@ -59,67 +59,15 @@ const SpecialtiesWithModals = () => {
               </CardContent>
             </Card>
 
-            {/* Clínica Médica */}
-            <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
-              <CardContent className="p-6 flex flex-col h-full">
-                <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=400&h=240&q=80" 
-                    alt="Clínica Médica" 
-                    className="w-full h-48 object-cover"
-                  />
-                </div>
-                <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Clínica Médica</h3>
-                <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Atendimento médico geral para avaliação da saúde, diagnóstico, tratamento de doenças
-                  comuns e encaminhamento para especialistas quando necessário.
-                </p>
-                <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Clínica Médica" 
-                    imageSrc="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&h=400&q=80"
-                  >
-                    <p className="text-xs">
-                      A Clínica Médica, também conhecida como Medicina Interna em alguns contextos, é a especialidade
-                      que se dedica ao cuidado integral da saúde do paciente adulto. O médico clínico geral é
-                      capacitado para diagnosticar e tratar uma ampla variedade de doenças.
-                    </p>
-                    <p className="text-xs">
-                      Este profissional é muitas vezes o primeiro contato do paciente com o sistema de saúde,
-                      realizando avaliações abrangentes, solicitando exames, prescrevendo tratamentos para
-                      condições comuns e coordenando o cuidado com outros especialistas quando necessário.
-                    </p>
-                    <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Principais serviços e atendimentos:</h4>
-                    <ul className="list-disc pl-5 space-y-2 text-xs">
-                      <li>Consultas de rotina e check-ups preventivos</li>
-                      <li>Diagnóstico e tratamento de doenças agudas (infecções, viroses, etc.)</li>
-                      <li>Manejo de doenças crônicas (hipertensão, diabetes, colesterol alto, etc.)</li>
-                      <li>Avaliação de sintomas inespecíficos</li>
-                      <li>Solicitação e interpretação de exames laboratoriais e de imagem</li>
-                      <li>Orientação sobre hábitos saudáveis e prevenção de doenças</li>
-                      <li>Encaminhamento para especialistas focais quando indicado</li>
-                      <li>Cuidados paliativos em algumas situações</li>
-                    </ul>
-                    <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Quando procurar um Clínico Geral:</h4>
-                    <ul className="list-disc pl-5 space-y-2 text-xs">
-                      <li>Para avaliações de saúde periódicas</li>
-                      <li>Na presença de sintomas novos ou persistentes</li>
-                      <li>Para manejo de condições crônicas já diagnosticadas</li>
-                      <li>Para obter orientações sobre vacinação e prevenção</li>
-                      <li>Antes de iniciar atividades físicas ou dietas restritivas</li>
-                    </ul>
-                  </SpecialtyModal>
-                </div>
-              </CardContent>
-            </Card>
+
 
             {/* Fonoaudiologia */}
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="/images/fonoaudiologia.jpg" 
-                    alt="Profissional de fonoaudiologia em atendimento" 
+                  <img
+                    src="/images/fonoaudiologia.jpg"
+                    alt="Profissional de fonoaudiologia em atendimento"
                     className="w-full h-48 object-cover"
                   />
                 </div>
@@ -128,17 +76,17 @@ const SpecialtiesWithModals = () => {
                   Prevenção, avaliação, diagnóstico e tratamento de distúrbios da comunicação oral e escrita, voz e audição.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Fonoaudiologia" 
+                  <SpecialtyModal
+                    title="Fonoaudiologia"
                     imageSrc="/images/fonoaudiologia.jpg"
                   >
                     <p className="text-xs">
-                      A Fonoaudiologia é a ciência que tem como objeto de estudo a comunicação humana (oral e escrita, voz e audição) 
-                      e as funções neurovegetativas (mastigação, deglutição e respiração). Atua na promoção da saúde, prevenção, 
+                      A Fonoaudiologia é a ciência que tem como objeto de estudo a comunicação humana (oral e escrita, voz e audição)
+                      e as funções neurovegetativas (mastigação, deglutição e respiração). Atua na promoção da saúde, prevenção,
                       avaliação e diagnóstico, orientação, terapia (habilitação e reabilitação).
                     </p>
                     <p className="text-xs">
-                      Nossos fonoaudiólogos trabalham com diversas faixas etárias, desde bebês até idosos, 
+                      Nossos fonoaudiólogos trabalham com diversas faixas etárias, desde bebês até idosos,
                       abordando uma ampla gama de condições que afetam a comunicação e funções relacionadas.
                     </p>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Principais áreas de atuação:</h4>
@@ -168,29 +116,29 @@ const SpecialtiesWithModals = () => {
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=400&h=240&q=80" 
-                    alt="Neuropsicologia" 
+                  <img
+                    src="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=400&h=240&q=80"
+                    alt="Neuropsicologia"
                     className="w-full h-48 object-cover"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Neuropsicologia</h3>
                 <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Avaliação e reabilitação das funções cognitivas e comportamentais relacionadas 
+                  Avaliação e reabilitação das funções cognitivas e comportamentais relacionadas
                   ao funcionamento cerebral, utilizando testes especializados.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Neuropsicologia" 
+                  <SpecialtyModal
+                    title="Neuropsicologia"
                     imageSrc="https://images.unsplash.com/photo-1559757175-5700dde675bc?auto=format&fit=crop&w=800&h=400&q=80"
                   >
                     <p className="text-xs">
-                      A Neuropsicologia é uma área especializada que estuda a relação entre o cérebro e o comportamento, 
-                      focando na avaliação das funções cognitivas como memória, atenção, linguagem, funções executivas, 
+                      A Neuropsicologia é uma área especializada que estuda a relação entre o cérebro e o comportamento,
+                      focando na avaliação das funções cognitivas como memória, atenção, linguagem, funções executivas,
                       entre outras, e sua relação com aspectos neurobiológicos.
                     </p>
                     <p className="text-xs">
-                      Nossos neuropsicólogos são profissionais altamente qualificados que realizam avaliações detalhadas 
+                      Nossos neuropsicólogos são profissionais altamente qualificados que realizam avaliações detalhadas
                       e desenvolvem programas de reabilitação cognitiva personalizados para cada paciente.
                     </p>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Principais serviços:</h4>
@@ -214,8 +162,8 @@ const SpecialtiesWithModals = () => {
                       <li>Acompanhamento de condições neurológicas</li>
                     </ul>
                     <p className="mt-6 font-medium text-xs">
-                      O processo de avaliação neuropsicológica geralmente envolve várias sessões e inclui entrevistas iniciais, 
-                      aplicação de testes padronizados, elaboração de relatório detalhado e devolutiva com orientações. 
+                      O processo de avaliação neuropsicológica geralmente envolve várias sessões e inclui entrevistas iniciais,
+                      aplicação de testes padronizados, elaboração de relatório detalhado e devolutiva com orientações.
                       A reabilitação neuropsicológica é planejada individualmente após a avaliação.
                     </p>
                   </SpecialtyModal>
@@ -223,7 +171,7 @@ const SpecialtiesWithModals = () => {
               </CardContent>
             </Card>
 
-            {/* Nutricionista */}
+            {/* Nutricionista - FORA NO MOMENTO
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
@@ -257,7 +205,7 @@ const SpecialtiesWithModals = () => {
                       <li>Nutrição Esportiva (melhora do desempenho e composição corporal)</li>
                       <li>Nutrição Materno-Infantil (gestantes, lactantes, crianças e adolescentes)</li>
                       <li>Nutrição Comportamental (mudança de hábitos e relação com a comida)</li>
-                      <li>Alergias e Intolerâncias Alimentares</li>
+                      <li>Alergias e Intolerências Alimentares</li>
                     </ul>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Benefícios do acompanhamento nutricional:</h4>
                     <ul className="list-disc pl-5 space-y-2 text-xs">
@@ -272,14 +220,15 @@ const SpecialtiesWithModals = () => {
                 </div>
               </CardContent>
             </Card>
+            */}
 
             {/* Orientação Parental */}
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=400&h=240&q=80" 
-                    alt="Orientação Parental" 
+                  <img
+                    src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=400&h=240&q=80"
+                    alt="Orientação Parental"
                     className="w-full h-48 object-cover"
                   />
                 </div>
@@ -289,8 +238,8 @@ const SpecialtiesWithModals = () => {
                   abordando desafios e promovendo um ambiente familiar saudável.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Orientação Parental" 
+                  <SpecialtyModal
+                    title="Orientação Parental"
                     imageSrc="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=800&h=400&q=80"
                   >
                     <p className="text-xs">
@@ -331,30 +280,30 @@ const SpecialtiesWithModals = () => {
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&w=400&h=240&q=80" 
-                    alt="Psicologia Clínica" 
+                  <img
+                    src="https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&w=400&h=240&q=80"
+                    alt="Psicologia Clínica"
                     className="w-full h-48 object-cover"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Psicologia Clínica</h3>
                 <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Atendimento psicológico para questões emocionais, comportamentais e relacionais, 
+                  Atendimento psicológico para questões emocionais, comportamentais e relacionais,
                   utilizando abordagens terapêuticas baseadas em evidências.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Psicologia Clínica" 
+                  <SpecialtyModal
+                    title="Psicologia Clínica"
                     imageSrc="https://images.unsplash.com/photo-1573497491765-dccce02b29df?auto=format&fit=crop&w=800&h=400&q=80"
                   >
                     <p className="text-xs">
-                      A Psicologia Clínica é a área que se dedica ao diagnóstico e tratamento de transtornos mentais, 
-                      dificuldades emocionais e problemas comportamentais, visando promover o bem-estar psicológico 
+                      A Psicologia Clínica é a área que se dedica ao diagnóstico e tratamento de transtornos mentais,
+                      dificuldades emocionais e problemas comportamentais, visando promover o bem-estar psicológico
                       e a qualidade de vida dos indivíduos.
                     </p>
                     <p className="text-xs">
-                      Em nossa clínica, oferecemos atendimento psicológico clínico com profissionais experientes 
-                      e especializados em diversas abordagens terapêuticas, incluindo Terapia Cognitivo-Comportamental (TCC), 
+                      Em nossa clínica, oferecemos atendimento psicológico clínico com profissionais experientes
+                      e especializados em diversas abordagens terapêuticas, incluindo Terapia Cognitivo-Comportamental (TCC),
                       Psicanálise, Terapia Sistêmica, entre outras.
                     </p>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Principais atendimentos:</h4>
@@ -377,7 +326,7 @@ const SpecialtiesWithModals = () => {
                       <li>Desenvolvimento de habilidades para regular emoções</li>
                     </ul>
                     <p className="mt-6 font-medium text-xs">
-                      As sessões de psicoterapia têm duração aproximada de 50 minutos e a frequência é definida 
+                      As sessões de psicoterapia têm duração aproximada de 50 minutos e a frequência é definida
                       de acordo com as necessidades individuais, geralmente sendo semanal no início do tratamento.
                     </p>
                   </SpecialtyModal>
@@ -389,29 +338,29 @@ const SpecialtiesWithModals = () => {
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=400&h=240&q=80" 
-                    alt="Psicologia do Adolescente" 
+                  <img
+                    src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=400&h=240&q=80"
+                    alt="Psicologia do Adolescente"
                     className="w-full h-48 object-cover"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Psicologia do Adolescente</h3>
                 <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Atendimento voltado para as questões específicas da adolescência, como formação de identidade, 
+                  Atendimento voltado para as questões específicas da adolescência, como formação de identidade,
                   relações sociais e desafios emocionais dessa fase.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Psicologia do Adolescente" 
+                  <SpecialtyModal
+                    title="Psicologia do Adolescente"
                     imageSrc="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&h=400&q=80"
                   >
                     <p className="text-xs">
-                      A Psicologia do Adolescente é uma área especializada que aborda as questões específicas desta fase do 
+                      A Psicologia do Adolescente é uma área especializada que aborda as questões específicas desta fase do
                       desenvolvimento, caracterizada por intensas transformações físicas, emocionais, cognitivas e sociais.
                     </p>
                     <p className="text-xs">
-                      Nossos psicólogos especializados em adolescência compreendem as particularidades deste período e 
-                      oferecem um espaço seguro e confidencial para que o adolescente possa expressar suas questões 
+                      Nossos psicólogos especializados em adolescência compreendem as particularidades deste período e
+                      oferecem um espaço seguro e confidencial para que o adolescente possa expressar suas questões
                       e trabalhar seu desenvolvimento emocional.
                     </p>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Principais questões abordadas:</h4>
@@ -438,9 +387,9 @@ const SpecialtiesWithModals = () => {
                       <li>Abordagem integrativa, considerando aspectos biológicos, psicológicos e sociais</li>
                     </ul>
                     <p className="mt-6 font-medium text-xs">
-                      As sessões de psicoterapia para adolescentes têm duração de aproximadamente 50 minutos. 
-                      A frequência geralmente é semanal, podendo ser ajustada conforme a necessidade. 
-                      Periodicamente são realizadas sessões com os pais ou responsáveis para orientações, 
+                      As sessões de psicoterapia para adolescentes têm duração de aproximadamente 50 minutos.
+                      A frequência geralmente é semanal, podendo ser ajustada conforme a necessidade.
+                      Periodicamente são realizadas sessões com os pais ou responsáveis para orientações,
                       sempre respeitando os limites de confidencialidade acordados com o adolescente.
                     </p>
                   </SpecialtyModal>
@@ -452,29 +401,29 @@ const SpecialtiesWithModals = () => {
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=400&h=240&q=80" 
-                    alt="Psicologia Infantil" 
+                  <img
+                    src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=400&h=240&q=80"
+                    alt="Psicologia Infantil"
                     className="w-full h-48 object-cover"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Psicologia Infantil</h3>
                 <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Atendimento especializado para crianças, utilizando técnicas apropriadas como 
+                  Atendimento especializado para crianças, utilizando técnicas apropriadas como
                   ludoterapia para abordar questões emocionais e comportamentais.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Psicologia Infantil" 
+                  <SpecialtyModal
+                    title="Psicologia Infantil"
                     imageSrc="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&h=400&q=80"
                   >
                     <p className="text-xs">
-                      A Psicologia Infantil é uma área especializada que se dedica à avaliação e tratamento de questões 
-                      emocionais, comportamentais e de desenvolvimento em crianças. Utiliza abordagens específicas para 
+                      A Psicologia Infantil é uma área especializada que se dedica à avaliação e tratamento de questões
+                      emocionais, comportamentais e de desenvolvimento em crianças. Utiliza abordagens específicas para
                       esta faixa etária, como a ludoterapia (terapia através do brincar).
                     </p>
                     <p className="text-xs">
-                      Nossos psicólogos infantis são especializados em compreender o universo da criança e utilizar 
+                      Nossos psicólogos infantis são especializados em compreender o universo da criança e utilizar
                       recursos terapêuticos apropriados, criando um ambiente seguro e acolhedor para o processo terapêutico.
                     </p>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Principais atendimentos:</h4>
@@ -499,8 +448,8 @@ const SpecialtiesWithModals = () => {
                       <li>Trabalho em equipe multidisciplinar quando indicado</li>
                     </ul>
                     <p className="mt-6 font-medium text-xs">
-                      As sessões de psicoterapia infantil têm duração aproximada de 45 a 50 minutos e são realizadas 
-                      em salas especialmente preparadas com recursos lúdicos. Periodicamente, são realizadas 
+                      As sessões de psicoterapia infantil têm duração aproximada de 45 a 50 minutos e são realizadas
+                      em salas especialmente preparadas com recursos lúdicos. Periodicamente, são realizadas
                       sessões de orientação com os pais ou responsáveis para acompanhamento do processo terapêutico.
                     </p>
                   </SpecialtyModal>
@@ -512,20 +461,20 @@ const SpecialtiesWithModals = () => {
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="/images/psicopedagogia.jpg" 
-                    alt="Atendimento de psicopedagogia com material lúdico" 
+                  <img
+                    src="/images/psicopedagogia.jpg"
+                    alt="Atendimento de psicopedagogia com material lúdico"
                     className="w-full h-48 object-cover"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Psicopedagogia</h3>
                 <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Atuação especializada nos processos de aprendizagem e suas dificuldades, 
+                  Atuação especializada nos processos de aprendizagem e suas dificuldades,
                   buscando identificar, prevenir e intervir em problemas de aprendizagem.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Psicopedagogia" 
+                  <SpecialtyModal
+                    title="Psicopedagogia"
                     imageSrc="/images/psicopedagogia.jpg"
                   >
                     <p className="text-xs">
@@ -562,6 +511,7 @@ const SpecialtiesWithModals = () => {
             </Card>
 
             {/* Psiquiatria */}
+            {/* Psiquiatria - FORA NO MOMENTO
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
@@ -619,34 +569,35 @@ const SpecialtiesWithModals = () => {
                 </div>
               </CardContent>
             </Card>
+            */}
 
             {/* Terapia de Casal e Família */}
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=400&h=240&q=80" 
-                    alt="Terapia de Casal e Família" 
+                  <img
+                    src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=400&h=240&q=80"
+                    alt="Terapia de Casal e Família"
                     className="w-full h-48 object-cover"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Terapia de Casal e Família</h3>
                 <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Abordagem terapêutica voltada para relações interpessoais, resolução de conflitos 
+                  Abordagem terapêutica voltada para relações interpessoais, resolução de conflitos
                   e melhoria da comunicação entre casais e familiares.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Terapia de Casal e Família" 
+                  <SpecialtyModal
+                    title="Terapia de Casal e Família"
                     imageSrc="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=800&h=400&q=80"
                   >
                     <p className="text-xs">
-                      A Terapia de Casal e Família é uma modalidade especializada de psicoterapia que aborda os padrões de 
-                      relacionamento e dinâmicas interpessoais entre membros de uma família ou casal. O foco está na compreensão 
+                      A Terapia de Casal e Família é uma modalidade especializada de psicoterapia que aborda os padrões de
+                      relacionamento e dinâmicas interpessoais entre membros de uma família ou casal. O foco está na compreensão
                       e modificação de padrões disfuncionais de interação.
                     </p>
                     <p className="text-xs">
-                      Nossos terapeutas de casal e família utilizam abordagens baseadas em evidências, como a Terapia Sistêmica, 
+                      Nossos terapeutas de casal e família utilizam abordagens baseadas em evidências, como a Terapia Sistêmica,
                       para ajudar a resolver conflitos, melhorar a comunicação e fortalecer os laços familiares.
                     </p>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Principais indicações:</h4>
@@ -671,9 +622,9 @@ const SpecialtiesWithModals = () => {
                       <li>Elaboração de estratégias para lidar com desafios familiares específicos</li>
                     </ul>
                     <p className="mt-6 font-medium text-xs">
-                      As sessões de terapia de casal e família têm duração aproximada de 60 a 90 minutos, 
-                      dependendo do número de participantes. A frequência é geralmente semanal ou quinzenal, 
-                      e o formato pode incluir sessões com todos os membros da família ou em arranjos específicos, 
+                      As sessões de terapia de casal e família têm duração aproximada de 60 a 90 minutos,
+                      dependendo do número de participantes. A frequência é geralmente semanal ou quinzenal,
+                      e o formato pode incluir sessões com todos os membros da família ou em arranjos específicos,
                       conforme a necessidade terapêutica.
                     </p>
                   </SpecialtyModal>
@@ -685,30 +636,30 @@ const SpecialtiesWithModals = () => {
             <Card className="bg-white border-mentalhealth-brown-50 shadow-md hover:shadow-lg transition-shadow">
               <CardContent className="p-6 flex flex-col h-full">
                 <div className="rounded-md overflow-hidden mb-6">
-                  <img 
-                    src="/images/TerapiaOcupacional.jpg" 
-                    alt="Terapeuta ocupacional em atividade com paciente" 
+                  <img
+                    src="/images/TerapiaOcupacional.jpg"
+                    alt="Terapeuta ocupacional em atividade com paciente"
                     className="w-full h-48 object-cover"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-mentalhealth-brown-600 mb-3">Terapia Ocupacional</h3>
                 <p className="text-mentalhealth-brown-600/80 mb-6">
-                  Intervenção focada na promoção da saúde e bem-estar através da ocupação, 
+                  Intervenção focada na promoção da saúde e bem-estar através da ocupação,
                   habilitando pessoas a participar das atividades da vida diária.
                 </p>
                 <div className="mt-auto flex justify-center">
-                  <SpecialtyModal 
-                    title="Terapia Ocupacional" 
+                  <SpecialtyModal
+                    title="Terapia Ocupacional"
                     imageSrc="/images/TerapiaOcupacional.jpg"
                   >
                     <p className="text-xs">
-                      A Terapia Ocupacional (TO) é uma profissão da área da saúde que promove a prevenção, tratamento e reabilitação 
-                      de indivíduos com alterações cognitivas, afetivas, perceptivas e psicomotoras, decorrentes ou não de distúrbios 
+                      A Terapia Ocupacional (TO) é uma profissão da área da saúde que promove a prevenção, tratamento e reabilitação
+                      de indivíduos com alterações cognitivas, afetivas, perceptivas e psicomotoras, decorrentes ou não de distúrbios
                       genéticos, traumáticos ou de doenças adquiridas.
                     </p>
                     <p className="text-xs">
-                      O terapeuta ocupacional utiliza atividades humanas (ocupações) como recurso terapêutico para desenvolver, 
-                      restaurar ou ampliar as capacidades funcionais dos indivíduos, buscando sua autonomia e independência 
+                      O terapeuta ocupacional utiliza atividades humanas (ocupações) como recurso terapêutico para desenvolver,
+                      restaurar ou ampliar as capacidades funcionais dos indivíduos, buscando sua autonomia e independência
                       nas atividades de vida diária (AVDs), trabalho, lazer e participação social.
                     </p>
                     <h4 className="text-xs font-semibold text-mentalhealth-brown-600 mt-6 mb-3">Áreas de atuação e intervenção:</h4>
@@ -733,6 +684,8 @@ const SpecialtiesWithModals = () => {
                 </div>
               </CardContent>
             </Card>
+
+
           </div>
         </div>
       </div>

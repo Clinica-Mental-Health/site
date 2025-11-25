@@ -12,13 +12,14 @@ const specialtiesList = [
   { value: "clinica_medica", label: "Clínica Médica" },
   { value: "fonoaudiologia", label: "Fonoaudiologia" },
   { value: "neuropsicologia", label: "Neuropsicologia" },
-  { value: "nutricionista", label: "Nutricionista" },
+  // { value: "nutricionista", label: "Nutricionista" }, // FORA NO MOMENTO
   { value: "orientacao_parental", label: "Orientação Parental" },
+  { value: "pediatria", label: "Pediatria 👶" },
   { value: "psicologia_clinica", label: "Psicologia Clínica" },
   { value: "psicologia_adolescente", label: "Psicologia do Adolescente" },
   { value: "psicologia_infantil", label: "Psicologia Infantil" },
   { value: "psicopedagogia", label: "Psicopedagogia" },
-  { value: "psiquiatria", label: "Psiquiatria" },
+  // { value: "psiquiatria", label: "Psiquiatria" }, // FORA NO MOMENTO
   { value: "terapia_casal_familia", label: "Terapia de Casal e Família" },
   { value: "terapia_ocupacional", label: "Terapia Ocupacional" },
   { value: "nao_sei_ainda", label: "Não sei / Gostaria de orientação" }, // Opção adicional
